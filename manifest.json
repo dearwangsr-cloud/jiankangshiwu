@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "健康食物库",
+  "short_name": "食物库",
+  "description": "记录食谱、菜品、水果与待买清单，建立自己的健康食物库。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
